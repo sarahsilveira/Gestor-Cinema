@@ -1,0 +1,12 @@
+Assento,Sexo,Idade
+A2,F,12
+A3,F,19
+B9,F,42
+B10,F,7
+D10,M,60
+G4,M,61
+G5,M,26
+G6,F,67
+H13,M,33
+H14,F,32
+H15,F,8
